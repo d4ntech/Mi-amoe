@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#071b22">
+<title>Para Bey ✨ — Bajo la misma estrella</title>
+<style>
+:root{--gold:#f8d98a;--cream:#fff4d8;--mint:#b9e7d0;--night:#06171d}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:radial-gradient(ellipse at 50% 10%,#244b4b 0%,#102d34 38%,#06171d 78%);color:var(--cream);font-family:Georgia,'Times New Roman',serif;overflow-x:hidden}
+.stars,.stars:before,.stars:after{position:fixed;inset:0;pointer-events:none;background-image:radial-gradient(2px 2px at 20% 30%,#fff8d8 50%,transparent 60%),radial-gradient(1px 1px at 70% 20%,#fff 50%,transparent 60%),radial-gradient(2px 2px at 85% 65%,#ffe8a8 50%,transparent 60%),radial-gradient(1px 1px at 40% 75%,#fff 50%,transparent 60%),radial-gradient(1px 1px at 10% 80%,#fff 50%,transparent 60%);background-size:320px 260px;opacity:.65;animation:twinkle 5s ease-in-out infinite alternate}
+.stars:before,.stars:after{content:"";transform:translate(100px,60px);opacity:.4}.stars:after{transform:translate(-80px,130px);opacity:.3}
+@keyframes twinkle{to{opacity:.25}}
+.firefly{position:fixed;width:9px;height:9px;border-radius:50%;background:#fff2a6;box-shadow:0 0 12px 5px #f6d76b99,0 0 30px 12px #b8e8b355;animation:float 9s ease-in-out infinite;pointer-events:none;z-index:1}
+.f1{left:12%;top:30%}.f2{left:84%;top:42%;animation-delay:2s}.f3{left:65%;top:78%;animation-delay:4s}
+@keyframes float{0%,100%{transform:translate(0,0);opacity:.4}50%{transform:translate(28px,-45px);opacity:1}}
+header{min-height:100svh;display:flex;align-items:center;justify-content:center;text-align:center;padding:70px 22px 55px;position:relative}
+.hero{max-width:760px;position:relative;z-index:2}
+.eyebrow{letter-spacing:.28em;text-transform:uppercase;color:var(--mint);font:11px Arial,sans-serif}
+h1{font-size:clamp(48px,10vw,92px);font-weight:normal;line-height:.98;margin:24px 0 16px;color:var(--gold);text-shadow:0 0 35px #f5d77844}
+h1 span{display:block;font-size:.48em;color:var(--cream);font-style:italic;margin-top:16px}
+.subtitle{font-size:18px;line-height:1.7;color:#e5e7cf;max-width:550px;margin:24px auto}
+.moon{width:145px;height:145px;border-radius:50%;margin:0 auto 24px;background:radial-gradient(circle at 35% 35%,#fff9d9,#f5d77e 55%,#d49d45 100%);box-shadow:0 0 35px #f7dc8a88,0 0 100px #f4d46b33;position:relative}
+.moon:after{content:"✦";position:absolute;right:-26px;top:22px;color:#fff3bd;font-size:30px;text-shadow:0 0 16px #fff}
+.btn{display:inline-block;border:1px solid #e8cf8d;color:var(--cream);padding:13px 23px;border-radius:40px;text-decoration:none;background:#ffffff0b;letter-spacing:.06em;cursor:pointer;font:13px Arial,sans-serif;transition:.25s}
+.btn:hover{background:#f6d98920;transform:translateY(-2px)}
+section{padding:75px 22px;position:relative;z-index:2}
+.panel{max-width:760px;margin:auto;border:1px solid #e8d18a55;background:linear-gradient(145deg,#15343acc,#0a2028dd);border-radius:24px;padding:clamp(25px,6vw,52px);box-shadow:0 20px 80px #0004}
+h2{font-weight:normal;color:var(--gold);font-size:clamp(30px,6vw,43px);text-align:center;margin:0 0 24px}
+.copy{font-size:18px;line-height:1.9;color:#f4eedc}
+.copy p{margin:0 0 18px}
+.signature{text-align:right;color:var(--gold);font-style:italic;font-size:21px;margin-top:30px}
+.lily{font-size:34px;text-align:center;margin:22px 0;color:#d9e9c8}
+.count{text-align:center}
+.count-grid{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin:28px 0}
+.unit{min-width:76px;padding:17px 12px;border:1px solid #e8d18a55;border-radius:15px;background:#ffffff09}
+.num{display:block;font:30px Arial,sans-serif;color:var(--gold)}
+.unit small{font:10px Arial,sans-serif;letter-spacing:.15em;color:var(--mint)}
+footer{text-align:center;padding:35px 20px 55px;color:#c5d6c7;font-size:14px;position:relative;z-index:2}
+footer strong{color:var(--gold);font-weight:normal}
+.music{position:fixed;right:18px;bottom:18px;z-index:5;border-radius:50px;background:#102d34eF;border:1px solid #e8d18a88;color:var(--gold);padding:12px 16px;font:12px Arial,sans-serif;cursor:pointer}
+.note{font-size:13px;color:#b8d3c4;text-align:center;margin-top:14px}
+@media(max-width:480px){.copy{font-size:16px}.moon{width:118px;height:118px}}
+</style>
+</head>
+<body>
+<div class="stars"></div><i class="firefly f1"></i><i class="firefly f2"></i><i class="firefly f3"></i>
+<header>
+ <div class="hero">
+  <div class="moon" aria-hidden="true"></div>
+  <div class="eyebrow">Una lucecita en la noche · Fin de año 2026</div>
+  <h1>Para Bey<span>bajo la misma estrella</span></h1>
+  <p class="subtitle">Hay luces que no necesitan estar cerca para iluminarlo todo. Esta noche, mi deseo más bonito tiene tu nombre.</p>
+  <a class="btn" href="#carta">Leer mi deseo para ti ↓</a>
+ </div>
+</header>
+<section id="carta">
+ <article class="panel">
+  <div class="eyebrow" style="text-align:center">Mi querida Bey</div>
+  <h2>Un año termina, pero mi cariño por ti no ✨</h2>
+  <div class="copy">
+   <p>Si algo bonito me deja este año, es haber coincidido contigo. Entre tantos días, personas y caminos, la vida me regaló la oportunidad de conocerte, de descubrir tus ocurrencias, tu sonrisa y esas pequeñas cosas tuyas que hacen que seas tú.</p>
+   <p>Como la luciérnaga Evangeline, que acompaña las noches con su luz, quiero que sepas que incluso en los días más oscuros deseo ser alguien que te dé calma, alegría y motivos para sonreír. No prometo que todo será perfecto, pero sí quiero seguir eligiéndote con sinceridad, paciencia y mucho amor.</p>
+   <p>Cuando llegue el nuevo año, no voy a pedir una historia sin dificultades. Voy a pedir que podamos seguir escribiendo la nuestra, cuidándonos, riéndonos por cualquier tontería y creando recuerdos que algún día miremos con una sonrisa.</p>
+   <p>Gracias por formar parte de mi año, Bey. Ojalá el próximo nos encuentre juntos, creciendo y queriéndonos cada día un poquito más.</p>
+  </div>
+  <div class="lily">☾ ✦ 🪷 ✦ ☽</div>
+  <div class="signature">Con todo mi cariño,<br>el chico que te elige ❤️</div>
+ </article>
+</section>
+<section>
+ <div class="panel count">
+  <div class="eyebrow">Una nueva página está por comenzar</div>
+  <h2>Faltan para el 2027</h2>
+  <div class="count-grid" aria-live="polite">
+   <div class="unit"><span class="num" id="days">--</span><small>DÍAS</small></div>
+   <div class="unit"><span class="num" id="hours">--</span><small>HORAS</small></div>
+   <div class="unit"><span class="num" id="mins">--</span><small>MINUTOS</small></div>
+   <div class="unit"><span class="num" id="secs">--</span><small>SEGUNDOS</small></div>
+  </div>
+  <p class="copy" style="text-align:center">Mi deseo para el año nuevo es sencillo: más momentos contigo, más abrazos y muchas razones para agradecer que nos encontramos.</p>
+  <p class="note">Cada estrella guarda un deseo bonito para nosotros.</p>
+ </div>
+</section>
+<footer>Hecho con amor, para <strong>Bey</strong> · Que nuestro próximo capítulo brille ✨</footer>
+<button class="music" id="musicBtn" type="button">♫ Música: activar</button>
+<script>
+const target = new Date('2027-01-01T00:00:00-04:00').getTime();
+function tick(){
+ const diff=Math.max(0,target-Date.now());
+ const d=Math.floor(diff/86400000),h=Math.floor(diff/3600000)%24,m=Math.floor(diff/60000)%60,s=Math.floor(diff/1000)%60;
+ document.getElementById('days').textContent=d;
+ document.getElementById('hours').textContent=String(h).padStart(2,'0');
+ document.getElementById('mins').textContent=String(m).padStart(2,'0');
+ document.getElementById('secs').textContent=String(s).padStart(2,'0');
+}
+tick();setInterval(tick,1000);
+
+// Melodía instrumental original y suave, generada en el navegador.
+let ctx=null, timer=null, playing=false, step=0;
+const notes=[392,440,523.25,440,349.23,392,493.88,392,329.63,392,440,523.25,493.88,440,392,349.23];
+function playNote(freq,when){
+ const osc=ctx.createOscillator(),gain=ctx.createGain();
+ osc.type='sine';osc.frequency.value=freq;
+ gain.gain.setValueAtTime(0,when);gain.gain.linearRampToValueAtTime(.055,when+.08);
+ gain.gain.exponentialRampToValueAtTime(.001,when+.85);
+ osc.connect(gain);gain.connect(ctx.destination);osc.start(when);osc.stop(when+.9);
+}
+const btn=document.getElementById('musicBtn');
+btn.addEventListener('click',async()=>{
+ if(!playing){
+  ctx=ctx||new (window.AudioContext||window.webkitAudioContext)();await ctx.resume();
+  playing=true;btn.textContent='♫ Música: paus ar';
+  timer=setInterval(()=>{playNote(notes[step%notes.length],ctx.currentTime);if(step%4===0)playNote(notes[step%notes.length]/2,ctx.currentTime);step++},520);
+ }else{clearInterval(timer);playing=false;btn.textContent='♫ Música: activar';}
+});
+</script>
+</body>
+</html>
